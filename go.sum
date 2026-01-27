@@ -1,0 +1,4 @@
+github.com/davidminor/uint128 v0.0.0-20141227063632-5745f1bf8041 h1:qoi7yYjM3LLf46ywYZhfnlBDvomgARPXoHrHin0VMr4=
+github.com/davidminor/uint128 v0.0.0-20141227063632-5745f1bf8041/go.mod h1:UnAjMMJUoLZbyh4yvwvprpO8Kx81XI/O7ovDLbjaNok=
+github.com/shopspring/decimal v1.4.0 h1:bxl37RwXBklmTi0C79JfXCEBD1cqqHt0bbgBAGFp81k=
+github.com/shopspring/decimal v1.4.0/go.mod h1:gawqmDU56v4yIKSwfBSFip1HdCCXN8/+DMd9qYNcwME=
